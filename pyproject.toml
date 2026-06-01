@@ -24,11 +24,11 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "boto3>=1.43.10",
+    "boto3>=1.43.18",
     "lz4>=4.4.5",
-    "polars>=1.40.1",
+    "polars>=1.41.2",
     "pyarrow>=24.0.0",
-    "typer>=0.25.1",
+    "typer>=0.26.4",
 ]
 
 [project.urls]
